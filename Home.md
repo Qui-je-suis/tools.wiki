@@ -1,4 +1,4 @@
-# Welcome to the mongrosbouchon wiki!
+# Welcome to the quijesuiswiki!
 
 Tout ce qu'il faut savoir pour débuter sur ce projet 
 
