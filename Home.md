@@ -2,8 +2,8 @@
 
 Tout ce qu'il faut savoir pour débuter sur ce projet 
 
-### Configuration 
-- [Environnement de travail](setWorkspace)
+### Environnement de travail
+- [Cloner le projet Git](setWorkspace)
 - IDEs
   - [Intelli J](setIntelliJ)  
   - [Vs code](setVs)  
