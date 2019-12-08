@@ -16,7 +16,9 @@ La version community est gratuite est contient nativement Maven et d'autres outi
 - Avoir [cloné le projet Git](setWorkspace) en local et installé IntelliJ.
 
 ### Créer le projet:
-- Lancer IntelliJ depuis votre raccourci pour arriver sur l'écran de bienvenue (https://photos.app.goo.gl/g25BaMmw4RUnnWx78) et cliquer sur "Open", puis sélectionner le fichier "pom.xml" dans le répertoire du microservice visé (https://photos.app.goo.gl/KkTCW488qUhAGrGU7). Cliquer sur "OK".
+- Lancer IntelliJ depuis votre raccourci pour arriver sur l'écran de bienvenue 
+[[pictures/Capture10.PNG]]
+  (https://photos.app.goo.gl/g25BaMmw4RUnnWx78) et cliquer sur "Open", puis sélectionner le fichier "pom.xml" dans le répertoire du microservice visé (https://photos.app.goo.gl/KkTCW488qUhAGrGU7). Cliquer sur "OK".
 - Cliquer sur "Open as a project" (https://photos.app.goo.gl/rGaw5JEXn5NEvDYd6).
 - Configurer le projet en allant dans le menu "File/Project Structure":
   - (https://photos.app.goo.gl/b6WEhzNFRE7bYoz4A)
