@@ -3,10 +3,6 @@
 ## **PRÉREQUIS:**
 - Installer [Git](setGit).
 - Installer Maven et le JDK (https://www.mkyong.com/maven/how-to-install-maven-in-windows/).
-- Installer l'IDE de votre choix  
-  - [Inteli J](setIntelliJ)  
-  - [Vs Code](setVsCode)  
-  - [Eclipse](setEclipse)  
 
 ## 1. CLONER EN LOCAL LE PROJET GIT:
 - Créer un dossier dédié au projet, par exemple dans C:\MesProjets\qui-je-suis.  
