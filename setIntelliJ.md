@@ -35,8 +35,11 @@ La version community est gratuite est contient nativement Maven et d'autres outi
 ### Créer le projet:
 - Lancer IntelliJ depuis votre raccourci pour arriver sur l'écran de bienvenue [[pictures/Capture10.PNG]]
 - Sélectionner "+ Create New Project". 
-- Une nouvelle fenêtre s'ouvre, sélectionner "Empty Project" puis "Next". [[pictures/Capture10.PNG]]
-- Une nouvelle fenêtre s'ouvre, renseigner le champ "Project location" en cliquant sur le bouton "..." à droite du champ (https://photos.app.goo.gl/Y5JGBrkX9td77Z7EA). Le champ "Project name" se remplira automatiquement, en reprenant le nom du dossier racine du projet en local. Ici, "qui-je-suis" est un exemple. Pour finir on clique sur "Finish".
+- Une nouvelle fenêtre s'ouvre, sélectionner "Empty Project" puis "Next". [[pictures/Capture11.PNG]]
+- Une nouvelle fenêtre s'ouvre, renseigner le champ "Project location" en cliquant sur le bouton "..." à droite du champ.
+Le champ "Project name" se remplira automatiquement, en reprenant le nom du dossier racine du projet en local.
+Ici, "qui-je-suis" est un exemple. Pour finir on clique sur "Finish".
+[[pictures/Capture12.PNG]]
 
 ### Configurer le projet:
 - IntelliJ se lance, avec en premier plan la fenêtre "Project structure" (https://photos.app.goo.gl/vZZAhn6Lu3jh2CUA8).
