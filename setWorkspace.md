@@ -28,3 +28,8 @@
 - Tapez la ligne de commande suivante : `./buildQuiJeSuis.sh`
   - Ce script va faire un "mvn clean install" sur chaque reposiroty du projet Git "Qui-je-suis", en prenant en compte la branche locale active et en occultant les tests présents dans chaque repository. Il va donc lancer via Maven un "clean" et "install" de chaque repository du projet en local et sur les branches actives. Les repositories "front" et "tools" ne sont pas des projets Maven et apparaitront dans une liste de repositories ayant levé une erreur, c'est normal (https://photos.app.goo.gl/UPzb41cbQkrE57pK8).
   - Il est possible également de lancer un "build" complet du projet avec les tests de chaque repository. Pour cela, il faut ajouter un "-t" à la fin de la ligne de commande qui exécute le script : `./buildQuiJeSuis.sh -t`
+
+## 4. INSTALLER L'IDE DE VOTRE CHOIX:
+  - [Inteli J](setIntelliJ)  
+  - [Vs Code](setVsCode)  
+  - [Eclipse](setEclipse)  
