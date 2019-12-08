@@ -2,12 +2,10 @@
 
 La version community est gratuite est contient nativement Maven et d'autres outils. 
    
-### IntelliJ  
-
+### IntelliJ
 - Aller sur le site (https://www.jetbrains.com/fr-fr/idea/features/editions_comparison_matrix.html)  
 
-### Jetbrains Tollbox 
-
+### Jetbrains Tollbox
 - Aller sur le site de Jetbrains (https://www.jetbrains.com/toolbox-app/)
 - Télécharger la toolBox  
 - Choisir les applications Jetbrains souhaitées
@@ -15,12 +13,14 @@ La version community est gratuite est contient nativement Maven et d'autres outi
 
 # 2. Mise en place du projet sous IntelliJ:
 ### Prérequis:
-
 - Avoir [cloné le projet Git](setWorkspace) en local et installé IntelliJ.
-### Importer le projet sous IntelliJ:
+
+### Créer le projet:
 - Lancer IntelliJ depuis votre raccourci pour arriver sur l'écran de bienvenue (https://photos.app.goo.gl/g25BaMmw4RUnnWx78) et sélectionner "+ Create New Project". 
 - Une nouvelle fenêtre s'ouvre, sélectionner "Empty Project" (https://photos.app.goo.gl/HugBWzyTv624LctB9) puis "Next".
 - Une nouvelle fenêtre s'ouvre, renseigner le champ "Project location" en cliquant sur le bouton "..." à droite du champ (https://photos.app.goo.gl/Y5JGBrkX9td77Z7EA). Le champ "Project name" se remplira automatiquement, en reprenant le nom du dossier racine du projet en local. Ici, "qui-je-suis" est un exemple. Pour finir on clique sur "Finish".
+
+### Configurer le projet:
 - IntelliJ se lance, avec en premier plan la fenêtre "Project structure" (https://photos.app.goo.gl/vZZAhn6Lu3jh2CUA8).
 - Dans un premier temps on va configurer le projet dans le menu "Project":
   - (https://photos.app.goo.gl/b6WEhzNFRE7bYoz4A)
@@ -28,6 +28,8 @@ La version community est gratuite est contient nativement Maven et d'autres outi
   - Configurer le niveau de langage du projet, ici 8 pour du Java 8.
   - Vider le champ "Project compiler output", aucune utilité pour le moment.
   - Cliquer sur "Apply" en bas à droite de la fenêtre pour valider la configuration.
+
+### Importer les modules:
 - Ensuite on va importer les modules, qui correspondent à nos microservices. Pour cela on se rend dans le menu "Modules":
   - Cliquer sur le "+" en haut de la fenêtre puis sur "Import module". Une nouvelle fenêtre s'ouvre avec l'arborescence du projet en local (https://photos.app.goo.gl/3rbKeAHGkHaTemgW9). Chaque dossier correspond à un module, à l'exception des dossiers "logs" et ".idea" qu'il faut ignorer pour le moment.
   - Pour les modules "tools" et "front":
