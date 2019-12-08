@@ -1,29 +1,36 @@
 # Processus de développement avec Vs code
+### Etapes de développement  ( ligne de commandes )  
 
-- récupération des branches
+- Récupération des branches  
 ```
 git fetch -p  
 git pull  
 ```
-- Création de la nouvelle branche
+- Création de la nouvelle branche  
 ```
-git checkout -b 'nomDeLaBranche' origin/master
+git checkout -b 'nomDeLaBranche' origin/master  
 ```  
+- Développement  
 
-- vérification 
 ```
-git status 
-git diff 'fichierModifié'
+ ...
 ```
-- ajout des fichiers  
+- Vérification  
 ```
-git add 'fichierModifié'
+git status  
+git diff 'fichierModifié'  
 ```
-- enregistrement des changements
+- Ajout des fichiers  
 ```
-git commit -m "'nomDeLaBranche' - 'Description breve des modifs' "
+git add 'fichierModifié'  
+```
+- Enregistrement des changements  
+```
+git commit -m "'nomDeLaBranche' - 'Description breve des modifs' "  
 ```  
-- envoi (push) des changements du dépot local au dépot distant
+- Envoi (push) des changements du dépot local au dépot distant  
 ```
-git push -u origin 'nomDeLaBranche'
+git push -u origin 'nomDeLaBranche'  
 ```
+
+- Puis, sur le site Github faire la merge request vers la branche Develop  
