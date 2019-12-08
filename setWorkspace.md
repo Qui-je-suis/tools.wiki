@@ -1,7 +1,7 @@
 # Guide de mise en place du projet sous Windows
 
 ## **PRÉREQUIS:**
-- Installer [Git](setGit).
+- Installer Git.
 - Installer Maven et le JDK (https://www.mkyong.com/maven/how-to-install-maven-in-windows/).
 
 ## 1. CLONER EN LOCAL LE PROJET GIT:
