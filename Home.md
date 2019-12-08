@@ -2,16 +2,16 @@
 
 Tout ce qu'il faut savoir pour débuter sur ce projet 
 
-## Configuration 
+### Configuration 
 - [Environnement de travail](setWorkspace)
 - IDEs
   - [Intelli J](setIntelliJ)  
   - [Vs code](setVs)  
   - [Eclipse](setEclipse)  
-## Processus de développement  
+### Processus de développement  
 - [Intelli J](useIntelliJ)  
 - [Vs code](useVs)  
 - [Eclipse](useEclipse)  
-## Processus de vérification
+### Processus de vérification
 - A faire
 
