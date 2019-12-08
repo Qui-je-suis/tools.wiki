@@ -11,7 +11,23 @@ La version community est gratuite est contient nativement Maven et d'autres outi
 - Choisir les applications Jetbrains souhaitées
 - Mettre à jour les applications d'un clic quand souhaitées
 
-# 2. Mise en place du projet sous IntelliJ:
+# 2. Ouvrir un seul microservice sous IntelliJ:
+### Prérequis:
+- Avoir [cloné le projet Git](setWorkspace) en local et installé IntelliJ.
+
+### Créer le projet:
+- Lancer IntelliJ depuis votre raccourci pour arriver sur l'écran de bienvenue (https://photos.app.goo.gl/g25BaMmw4RUnnWx78) et cliquer sur "Open", puis sélectionner le fichier "pom.xml" dans le répertoire du microservice visé (https://photos.app.goo.gl/KkTCW488qUhAGrGU7). Cliquer sur "OK".
+- Cliquer sur "Open as a project" (https://photos.app.goo.gl/rGaw5JEXn5NEvDYd6).
+- Configurer le projet en allant dans le menu "File/Project Structure":
+  - (https://photos.app.goo.gl/b6WEhzNFRE7bYoz4A)
+  - Dans le menu "Project", sélectionner le SDK (IntelliJ propose un SDK par défaut, et on peut aussi cliquer sur "New..." pour aller chercher un SDK déjà installé en local).
+  - Configurer le niveau de langage du projet, ici 8 pour du Java 8.
+  - Vider le champ "Project compiler output", aucune utilité pour le moment.
+  - Cliquer sur "Apply" en bas à droite de la fenêtre pour valider la configuration.
+
+- Le projet est ouvert, comportant seulement le microservice visé pour travailler.
+
+# 3. Mise en place du projet complet sous IntelliJ:
 ### Prérequis:
 - Avoir [cloné le projet Git](setWorkspace) en local et installé IntelliJ.
 
