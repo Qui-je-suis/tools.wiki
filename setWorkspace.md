@@ -10,7 +10,7 @@
 - Double-clic sur le dossier "qui-je-suis" : je suis donc à la racine du projet. [[pictures/Capture2.PNG]]
 - Clic-doit n'importe où dans la fenêtre et sélectionner l'option "Git Bash Here". [[pictures/Capture3.PNG]]
 - Une fois GitBash ouvert :
-  - Tapez la ligne de commande suivante : `git clone https://github.com/Qui-je-suis/tools.git`
+  - Tapez la ligne de commande suivante : `git clone https://gitlab.com/quijesuis/tools.git`
   - Le repository "tools" est créé à la racine du projet, dans le dossier "qui-je-suis". [[pictures/Capture4.PNG]]
 - Dans le dossier "tools" se trouve un sous-dossier "script" dans lequel sont présents 4 scripts.
 Copier les 4 scripts à la racine du projet, dans le dossier "qui-je-suis". [[pictures/Capture5.PNG]]
